@@ -20,7 +20,7 @@ The dataset has 10,000 rows and 13 columns: Order_ID, Order_Date, Category, Prod
 - Average Order Value = Net Sales ÷ number of net orders.
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ## 6. Key findings
 1. Net sales were ₹14.01 Cr from 10,000 orders, with a profit margin of 23.67%. Cancelled and returned orders account for about ₹1.56 Cr, roughly 10% of gross sales.
