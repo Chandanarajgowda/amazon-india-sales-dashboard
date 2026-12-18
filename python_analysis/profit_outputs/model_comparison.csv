@@ -1,0 +1,4 @@
+Model,R² (0 = no better than average),Average error (margin points)
+No model (average margin for all),-0.0003,5.8
+Ridge regression,-0.0081,5.82
+Gradient boosting,-0.0123,5.82

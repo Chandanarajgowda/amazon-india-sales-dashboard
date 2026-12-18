@@ -1,0 +1,7 @@
+Measure,Method,Average error (INR),Average error %,"Bias (INR, + = under-forecast)"
+Net Sales,Trend (damped),354423.0,7.35,337983.0
+Net Sales,12-month average,493333.0,10.22,493333.0
+Net Sales,Trend + yearly pattern,559397.0,11.59,423247.0
+Profit,Trend (damped),84747.0,7.41,84747.0
+Profit,Trend + yearly pattern,107189.0,9.38,63690.0
+Profit,12-month average,111231.0,9.73,111231.0

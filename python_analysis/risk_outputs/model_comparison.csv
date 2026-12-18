@@ -1,0 +1,4 @@
+Model,ROC-AUC,Meaning
+No model (same score for every order),0.5,Same as guessing
+Logistic regression,0.503,Same as guessing
+Gradient boosting,0.479,Same as guessing

@@ -1,0 +1,24 @@
+Factor,Value,Orders,Lost rate %,Gap vs average (points),Factor is significant?,p-value for factor
+Category,Beauty & Personal Care,1373,11.58,0.79,No,0.6689
+Category,Apparel & Fashion,2359,10.94,0.15,No,0.6689
+Category,Electronics & Mobiles,2765,10.85,0.06,No,0.6689
+Category,Home & Kitchen,1735,10.43,-0.35,No,0.6689
+Category,Pantry & Groceries,900,9.67,-1.12,No,0.6689
+Fulfillment,Merchant (FBM),875,12.23,1.44,Yes,0.0198
+Fulfillment,Seller Flex,1815,12.18,1.39,Yes,0.0198
+Fulfillment,Amazon (FBA),6442,10.2,-0.59,Yes,0.0198
+Payment Method,Credit/Debit Card,1880,12.18,1.39,No,0.0934
+Payment Method,UPI,4539,10.82,0.03,No,0.0934
+Payment Method,Net Banking,948,10.23,-0.55,No,0.0934
+Payment Method,Cash on Delivery (COD),1331,9.92,-0.87,No,0.0934
+Payment Method,Amazon Pay Later,434,8.29,-2.49,No,0.0934
+Ship State,Rajasthan,413,12.59,1.8,No,0.792
+Ship State,Telangana,826,11.5,0.71,No,0.792
+Ship State,Uttar Pradesh,916,11.24,0.46,No,0.792
+Ship State,Maharashtra,1678,11.2,0.42,No,0.792
+Ship State,Delhi,1320,10.83,0.05,No,0.792
+Ship State,Karnataka,1384,10.69,-0.09,No,0.792
+Ship State,Tamil Nadu,1010,10.2,-0.59,No,0.792
+Ship State,Gujarat,545,10.09,-0.69,No,0.792
+Ship State,West Bengal,601,9.98,-0.8,No,0.792
+Ship State,Kerala,439,8.66,-2.13,No,0.792

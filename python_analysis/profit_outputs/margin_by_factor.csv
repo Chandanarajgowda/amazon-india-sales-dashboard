@@ -1,0 +1,24 @@
+Factor,Value,Orders,Average margin %,Gap vs average (points),Factor is significant?,p-value for factor
+Category,Electronics & Mobiles,2465,23.65,0.14,No,0.6051
+Category,Home & Kitchen,1554,23.56,0.05,No,0.6051
+Category,Apparel & Fashion,2101,23.47,-0.03,No,0.6051
+Category,Pantry & Groceries,813,23.42,-0.09,No,0.6051
+Category,Beauty & Personal Care,1214,23.28,-0.23,No,0.6051
+Fulfillment,Seller Flex,1594,23.81,0.3,No,0.1372
+Fulfillment,Amazon (FBA),5785,23.44,-0.07,No,0.1372
+Fulfillment,Merchant (FBM),768,23.4,-0.11,No,0.1372
+Payment Method,Cash on Delivery (COD),1199,23.71,0.2,No,0.2633
+Payment Method,UPI,4048,23.56,0.05,No,0.2633
+Payment Method,Credit/Debit Card,1651,23.51,0.0,No,0.2633
+Payment Method,Amazon Pay Later,398,23.22,-0.28,No,0.2633
+Payment Method,Net Banking,851,23.1,-0.41,No,0.2633
+Ship State,Uttar Pradesh,813,23.72,0.21,No,0.979
+Ship State,Telangana,731,23.66,0.15,No,0.979
+Ship State,Rajasthan,361,23.6,0.1,No,0.979
+Ship State,West Bengal,541,23.59,0.09,No,0.979
+Ship State,Tamil Nadu,907,23.58,0.07,No,0.979
+Ship State,Kerala,401,23.51,0.0,No,0.979
+Ship State,Maharashtra,1490,23.46,-0.05,No,0.979
+Ship State,Gujarat,490,23.4,-0.11,No,0.979
+Ship State,Karnataka,1236,23.4,-0.11,No,0.979
+Ship State,Delhi,1177,23.36,-0.14,No,0.979
