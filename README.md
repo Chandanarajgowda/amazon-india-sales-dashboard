@@ -1,5 +1,5 @@
 # Amazon India Sales Dashboard
-**Student:** Chandana M R | **Tool used:** Excel
+**Student:** Chandana M R | **Tool used:** Excel & Jupyter Notebook
 
 ## 1. Project overview
 This dashboard gives Ravi, a manager with a non-technical background, a one-page view of Amazon India sales from January 2024 to August 2026. It shows overall sales and profit, category and product performance, order status with returns and cancellations, and payment, fulfilment and state performance. It is designed so Ravi can understand the business without technical knowledge.
@@ -10,7 +10,7 @@ The dataset has 10,000 rows and 13 columns: Order_ID, Order_Date, Category, Prod
 ## 3. Data preparation
 - Checks done: no missing values, no duplicate Order_IDs, and all 10,000 rows were checked. The date column was kept exactly as received, and the original file in the data folder was not edited.
 - Fields I created: Net Sales (sales excluding cancelled and returned orders) and Net Units (units excluding cancelled and returned orders). Monthly totals use the first seven characters of Order_Date (YYYY-MM).
-- How I treated cancelled and returned orders: these orders still carry sales value (about ₹1.56 Cr) but have zero profit. Gross Sales includes them and Net Sales excludes them. Revenue, profit margin and average order value use Net Sales, so the figures show the money the business keeps.
+- How I treated cancelled and returned orders: these orders still carry sales value (about ₹1.56 Cr) but have zero profit. Gross Sales includes them, and Net Sales excludes them. Revenue, profit margin, and average order value use Net Sales, so the figures show the money the business keeps.
 
 ## 4. KPI definitions
 - Total Sales = SUM of Total_Sales_INR for all orders (Gross Sales). Net Sales = SUMIFS of Total_Sales_INR where Order_Status is not "Cancelled" or "Returned".
@@ -30,9 +30,9 @@ The dataset has 10,000 rows and 13 columns: Order_ID, Order_Date, Category, Prod
 5. UPI is the largest payment method by net sales at ₹7.04 Cr. Maharashtra is the largest state at ₹2.66 Cr, followed by Karnataka at ₹2.22 Cr and Delhi at ₹2.00 Cr. Differences in lost orders between payment methods are not statistically significant (p ≈ 0.09).
 
 ## 7. Recommendations
-1. Review the process for seller-fulfilled orders (Merchant FBM and Seller Flex). Their loss rate is about 2 percentage points higher than Amazon-fulfilled orders. Matching the FBA rate would prevent roughly 54 lost orders across the period. This is supported by finding 4.
+1. Review the process for seller-fulfilled orders (Merchant FBM and Seller Flex). Their loss rate is about 2 percentage points higher than that for Amazon-fulfilled orders. Matching the FBA rate would prevent roughly 54 lost orders across the period. This is supported by finding 4.
 2. Focus returns and cancellation reviews on Electronics & Mobiles, which loses ₹1.24 Cr in sales, more than any other category. This is supported by finding 2.
-3. Collect cost data (purchase cost, commissions and shipping) before setting profit margin targets. Profit margin on individual orders ranges from about 14% to 33%, and the current data cannot explain why. This is supported by the margin analysis in python_analysis.
+3. Collect cost data (purchase cost, commissions, and shipping) before setting profit margin targets. Profit margin on individual orders ranges from about 14% to 33%, and the current data cannot explain why. This is supported by the margin analysis in python_analysis.
 
 ## 8. How to use the dashboard
 - Use the two dropdowns at the top of the Dashboard sheet, Category and Fulfilment. Choose "All" to see the whole business, or choose one value. The cards and charts update automatically.
